@@ -4,6 +4,7 @@ netcat-openbsd
 apache2-utils
 iproute2
 graphviz
+procps
 curl
 git
 jq
