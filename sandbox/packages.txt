@@ -1,7 +1,10 @@
-lsof
+ca-certificates
+libxkbcommon0
+iputils-ping
+dnsutils
+xz-utils
+ripgrep
+libxi6
 procps
 ffmpeg
-ripgrep
-xz-utils
-dnsutils
-iputils-ping
+lsof

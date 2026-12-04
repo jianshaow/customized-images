@@ -1,7 +1,5 @@
-ca-certificates
 libopenblas0
 libvulkan1
 libatomic1
 bubblewrap
-procps
 zstd
