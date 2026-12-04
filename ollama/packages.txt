@@ -4,6 +4,4 @@ libvulkan1
 libatomic1
 bubblewrap
 procps
-curl
 zstd
-git
