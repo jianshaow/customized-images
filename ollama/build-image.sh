@@ -10,7 +10,8 @@ base_tag=3.12
 docker pull jianshao/sandbox-base:${base_tag}
 
 image=jianshao/ollama
-docker build -t ${image}:latest . --build-arg OLLAMA_VER=${ollama_ver} --build-arg TAG=${base_tag} $*
+docker build -t ${image}:latest . --build-context common_ctx=../common \
+       --build-arg OLLAMA_VER=${ollama_ver} --build-arg TAG=${base_tag} $*
 docker tag ${image}:latest ${image}:${ollama_ver}
 docker push ${image}:${ollama_ver}
 docker push ${image}:latest

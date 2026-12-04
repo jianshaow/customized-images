@@ -10,7 +10,8 @@ base_image=jianshao/py-rt-base
 docker pull ${base_image}:${python_ver}
 
 image=jianshao/py-dev-base
-docker build -t ${image}:$python_ver . --build-arg TAG=${python_ver} $*
+docker build -t ${image}:$python_ver . --build-context common_ctx=../common \
+       --build-arg TAG=${python_ver} $*
 docker push ${image}:$python_ver
 
 echo "Done"

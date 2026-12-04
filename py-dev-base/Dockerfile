@@ -4,10 +4,11 @@ ARG TAG=3.12
 FROM ${BASE_IMAGE}:${TAG}
 
 USER root
-RUN --mount=type=bind,source=packages.txt,target=packages.txt \
+RUN --mount=type=bind,from=common_ctx,source=apt-install.sh,target=/usr/local/bin/apt-install.sh \
+    --mount=type=bind,source=packages.txt,target=packages.txt \
     apt-install.sh packages.txt
 
-COPY docker-entrypoint.sh /usr/local/bin/
+COPY --from=common_ctx docker-entrypoint.sh /usr/local/bin/
 ENTRYPOINT [ "docker-entrypoint.sh" ]
 CMD [ "/bin/bash" ]
 

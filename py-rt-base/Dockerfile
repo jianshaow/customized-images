@@ -5,8 +5,6 @@ FROM ${BASE_IMAGE}:${TAG}
 
 RUN useradd -ms /bin/bash devel
 
-COPY apt-install.sh /usr/local/bin/
-
 USER devel
 ENV HOME=/home/devel
 WORKDIR $HOME
