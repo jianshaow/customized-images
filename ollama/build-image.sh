@@ -6,7 +6,7 @@ if [ "$ollama_ver" == "" ]; then
 fi
 echo "Using ollama version: ${ollama_ver}"
 
-base_tag=3.12
+base_tag=latest
 docker pull jianshao/sandbox-base:${base_tag}
 
 image=jianshao/ollama
