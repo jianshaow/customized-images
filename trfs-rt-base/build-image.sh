@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -e
 
 if [ -z "$pt_ver" ]; then
     pt_ver=2.14.1

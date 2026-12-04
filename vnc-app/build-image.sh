@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -e
 
 if [ -z "$ubuntu_vnc_ver" ]; then
     ubuntu_vnc_ver=24.04

@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -e
 
 if [ "$tf_ver" == "" ]; then
     tf_ver=2.20.0

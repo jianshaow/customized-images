@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -e
 
 base_image=mcp/gitlab
 docker pull ${base_image}:latest

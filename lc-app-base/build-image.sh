@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -e
 
 if [ "$python_ver" == "" ]; then
     python_ver=3.12

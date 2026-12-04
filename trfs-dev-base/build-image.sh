@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -e
 
 base_image=jianshao/trfs-rt-base
 if [ "$trfs_ver" == "" ]; then

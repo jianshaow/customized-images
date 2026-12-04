@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -e
 
 if [ "$ollama_ver" == "" ]; then
     ollama_ver=$(curl -sL https://api.github.com/repos/ollama/ollama/releases/latest | grep tag_name | cut -d '"' -f4)

@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -e
 
 if [ "$ubuntu_ver" == "" ]; then
     ubuntu_ver=22.04

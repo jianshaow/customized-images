@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -e
 
 base_image=jianshao/li-app-base
 docker pull ${base_image}:latest

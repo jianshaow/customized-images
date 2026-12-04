@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -e
 
 if [ "$java_ver" == "" ]; then
     java_ver=21
