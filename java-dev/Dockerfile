@@ -3,11 +3,11 @@ ARG JAVA_VER=21
 FROM jianshao/java-base:${JAVA_VER}
 
 USER root
-RUN --mount=type=bind,source=packages.txt,target=packages.txt \
-    apt-install.sh packages.txt && ln -s /home/ubuntu /home/devel
+RUN --mount=type=bind,from=common_ctx,source=apt-install.sh,target=/usr/local/bin/apt-install.sh \
+    --mount=type=bind,source=packages.txt,target=packages.txt apt-install.sh packages.txt
 
-COPY docker-entrypoint.sh /usr/local/bin/
+COPY --from=common_ctx docker-entrypoint.sh /usr/local/bin/
 ENTRYPOINT [ "docker-entrypoint.sh" ]
 CMD [ "/bin/bash" ]
 
-USER ubuntu
+USER devel
