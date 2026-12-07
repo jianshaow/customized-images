@@ -4,7 +4,7 @@ ARG TAG=lts
 FROM ${BASE_IMAGE}:${TAG}
 
 USER root
-RUN rm -rf /home/devel && useradd -ms /bin/bash -N -G users -u 1034 devel
+RUN usermod -u 1034 -g users devel && chown -R devel:users /home/devel
 
 USER devel
 ENV HOME=/home/devel
