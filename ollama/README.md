@@ -11,7 +11,7 @@
 export nextchat_ver=2.16.1
 # run a ollama server
 docker run --name ollama-server -it --rm -p 11434:11434 \
-           -v $HOME/.ollama:/home/ubuntu/.ollama \
+           -v $HOME/.ollama:/home/devel/.ollama \
            jianshao/ollama-server:latest
 
 # run a codellama with cli
