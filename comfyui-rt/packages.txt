@@ -1,7 +1,7 @@
-libgl-dev
 libglib2.0-dev
 openssh-client
 netcat-openbsd
+libgl-dev
 curl
 wget
 git
