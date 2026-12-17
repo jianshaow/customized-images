@@ -5,7 +5,7 @@ FROM ${BASE_IMAGE}:${TAG}
 
 USER root
 RUN --mount=type=bind,from=common_ctx,source=apt-install.sh,target=/usr/local/bin/apt-install.sh \
-    --mount=type=bind,source=packages.txt,target=packages.txt \
+    --mount=type=bind,source=packages.txt,target=packages.txt apt-get update && \
     apt-get install -y --no-install-recommends software-properties-common && \
     add-apt-repository -y ppa:xtradeb/apps && \
     apt-get purge -y --auto-remove software-properties-common && \
