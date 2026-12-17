@@ -1,5 +1,4 @@
-libxkbcommon0
+chromium
 xz-utils
 ripgrep
-libxi6
 ffmpeg
