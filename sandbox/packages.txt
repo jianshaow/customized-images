@@ -1,4 +1,5 @@
 chromium-sandbox
+chromium
 xz-utils
 ripgrep
 ffmpeg
