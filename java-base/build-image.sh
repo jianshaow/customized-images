@@ -6,16 +6,16 @@ if [ "$java_ver" == "" ]; then
 fi
 echo "Using java version: ${java_ver}"
 
-if [ "$ubuntu_ver" == "" ]; then
-    ubuntu_ver=24.04
+if [ "$debian_ver" == "" ]; then
+    debian_ver=trixie-slim
 fi
-echo "Using Ubuntu version: ${ubuntu_ver}"
+echo "Using Debian version: ${debian_ver}"
 
-base_image=ubuntu
-docker pull ${base_image}:${ubuntu_ver}
+base_image=debian
+docker pull ${base_image}:${debian_ver}
 
 image=jianshao/java-base
-docker build -t ${image}:${java_ver} . --build-arg TAG=${ubuntu_ver} --build-arg JAVA_VER=${java_ver} --build-context common_ctx=../common $*
+docker build -t ${image}:${java_ver} . --build-arg TAG=${debian_ver} --build-arg JAVA_VER=${java_ver} --build-context common_ctx=../common $*
 docker push ${image}:${java_ver}
 
 echo "Done"
