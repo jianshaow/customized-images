@@ -1,9 +1,8 @@
-libatk-bridge2.0-0t64
+chromium-sandbox
 netcat-openbsd
 openssh-client
-libxkbcommon0
 apache2-utils
-libgbm-dev
+chromium
 iproute2
 graphviz
 gradle
