@@ -1,6 +1,6 @@
 # java-base
 
 ~~~ shell
-export java_ver=21
+# java_ver=17 debian_ver=bookworm-slim \
 ./build-image.sh
 ~~~

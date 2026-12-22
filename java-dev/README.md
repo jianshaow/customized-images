@@ -1,6 +1,6 @@
 # java-dev
 
 ~~~ shell
-export java_ver=21
+# java_ver=17 \
 ./build-image.sh
 ~~~
