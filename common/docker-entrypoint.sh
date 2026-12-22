@@ -13,7 +13,15 @@ if [ -d "$HOME/.nvm" ]; then
 fi
 
 if [ -n "$EXTRA_PATH" ]; then
-    export PATH=$EXTRA_PATH:$PATH
+    export PATH="$EXTRA_PATH:$PATH"
+fi
+
+if [ "$USE_DBUS" = "true" ] || [ "$USE_DBUS" = "1" ]; then
+    if command -v dbus-run-session >/dev/null 2>&1; then
+        exec dbus-run-session -- "$@"
+    else
+        echo "Warning: USE_DBUS is enabled, but dbus-run-session is not installed. Falling back to direct execution." >&2
+    fi
 fi
 
 exec "$@"
