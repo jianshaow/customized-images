@@ -1,4 +1,5 @@
 chromium-sandbox
+fonts-noto-cjk
 chromium
 xz-utils
 ripgrep

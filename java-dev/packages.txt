@@ -1,4 +1,5 @@
 chromium-sandbox
+fonts-noto-cjk
 netcat-openbsd
 openssh-client
 apache2-utils
