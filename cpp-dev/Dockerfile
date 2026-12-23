@@ -5,7 +5,7 @@ FROM ${BASE_IMAGE}:${TAG}
 
 COPY apt-install.sh /usr/local/bin/
 RUN --mount=type=bind,source=packages.txt,target=packages.txt \
-    apt-install.sh packages.txt && \
+    apt-install.sh -f packages.txt && \
     useradd -ms /bin/bash devel
 
 USER devel

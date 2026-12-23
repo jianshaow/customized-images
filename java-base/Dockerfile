@@ -7,7 +7,7 @@ ARG JAVA_VER=21
 
 RUN --mount=type=bind,from=common_ctx,source=apt-install.sh,target=/usr/local/bin/apt-install.sh \
     --mount=type=bind,source=packages.txt,target=packages.txt \
-    apt-install.sh packages.txt openjdk-${JAVA_VER}-jdk && \
+    apt-install.sh -f packages.txt -p openjdk-${JAVA_VER}-jdk && \
     useradd -ms /bin/bash devel
 
 USER devel
