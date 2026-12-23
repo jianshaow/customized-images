@@ -3,6 +3,7 @@ ARG TAG=3.12-slim
 
 FROM ${BASE_IMAGE}:${TAG}
 
+ENV DEBIAN_FRONTEND=noninteractive
 RUN useradd -ms /bin/bash devel
 
 USER devel

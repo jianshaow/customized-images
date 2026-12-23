@@ -3,6 +3,8 @@ ARG TAG=trixie-slim
 
 FROM ${BASE_IMAGE}:${TAG}
 
+ENV DEBIAN_FRONTEND=noninteractive
+
 ARG JAVA_VER=21
 
 RUN --mount=type=bind,from=common_ctx,source=apt-install.sh,target=/usr/local/bin/apt-install.sh \

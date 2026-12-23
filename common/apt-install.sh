@@ -17,7 +17,7 @@ while getopts ":f:p:uh" opt; do
     case "$opt" in
     f)
         [ -f "$OPTARG" ] || { echo "Package file not found: $OPTARG" >&2; exit 1; }
-        while IFS= read -r pkg; do
+        while IFS= read -r pkg || [ -n "$pkg" ]; do
             packages+=("$pkg")
         done < <(sed -e '/^\s*#.*$/d' -e '/^\s*$/d' "$OPTARG")
         ;;
